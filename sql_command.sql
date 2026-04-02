@@ -1,0 +1,5 @@
+-- USE ticketing_db;
+-- SHOW TABLES;
+-- DESCRIBE users;
+-- DESCRIBE bookings;
+-- SELECT * FROM events;
